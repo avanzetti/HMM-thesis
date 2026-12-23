@@ -4,7 +4,7 @@
 *A GMM-HMM framework with soft-weighted CVaR optimization*
 
 Bachelor's thesis in Business and Economics, Department of Finance, University of Zurich
-Alessandro Vanzetti · Supervisor: Prof. Dr. Marc Paolella · Submitted 21 July 2026 · Grade 6.0/6
+Alessandro Vanzetti · Supervisor: Prof. Dr. Marc Paolella · Submitted 21 July 2026 
 
 **[Read the full thesis (PDF, 72 pages)](Thesis.pdf)**
 
