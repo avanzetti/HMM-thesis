@@ -70,7 +70,3 @@ python multi_asset_GJR_HMM_RUCVaR.py
 ```
 
 The script prints a QLIKE comparison of the volatility forecasts (EWMA, GARCH, GJR-GARCH, last week's realized volatility), the number of fallbacks, the strategy's average weights and the performance table. The volatility step is the slow part: it fits one GARCH and one simulated GJR-GARCH model for each of roughly 1,100 weeks. Because the GJR-GARCH forecasts are simulated, results from other data or runs can differ slightly from Table 3.5.
-
-## Citation
-
-Vanzetti, A. (2026). *Is Timing the Market Possible? A Hidden Markov Model Approach to Regime-Switching in Asset Allocation.* Bachelor's thesis, Department of Finance, University of Zurich.
